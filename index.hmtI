@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Cafe Mrjana | ميني مقهى مرجانة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/dist/css/all.min.css">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --orange: #e67e22;
+            --dark-brown: #2c1a1a;
+            --light-bg: #fffaf5;
+        }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: var(--light-bg); margin: 0; padding: 0; color: #333; }
+        
+        header { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1559925393-8be0ec41b507?q=80&w=1000');
+            background-size: cover; background-position: center; color: white; padding: 60px 20px; text-align: center; border-bottom: 5px solid var(--gold);
+        }
+        
+        h1 { margin: 0; font-size: 2.8em; color: var(--gold); text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .subtitle { font-size: 1.2em; color: #f1f1f1; margin-top: 10px; }
+
+        .menu-container { display: flex; flex-wrap: wrap; justify-content: center; padding: 40px 10px; gap: 25px; }
+        
+        .food-card { 
+            background: white; border-radius: 20px; overflow: hidden; width: 320px; 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08); transition: 0.4s; border: 1px solid #eee;
+        }
+        .food-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.15); }
+        
+        .food-card img { width: 100%; height: 230px; object-fit: cover; }
+        
+        .food-details { padding: 20px; text-align: center; }
+        .food-details h3 { margin: 10px 0; color: var(--dark-brown); font-size: 1.5em; }
+        .food-details p { color: #7f8c8d; font-size: 0.95em; line-height: 1.4; margin-bottom: 15px; }
+        
+        .price-tag { 
+            display: inline-block; background: var(--orange); color: white; 
+            padding: 6px 20px; border-radius: 50px; font-weight: bold; font-size: 1.2em; margin-bottom: 15px; 
+        }
+        
+        .order-btn { 
+            display: flex; align-items: center; justify-content: center; gap: 10px;
+            background: #25D366; color: white; text-decoration: none; padding: 12px; 
+            border-radius: 12px; font-weight: bold; transition: 0.3s;
+        }
+        .order-btn:hover { background: #1ebd5b; }
+
+        footer { background: var(--dark-brown); color: white; padding: 20px; text-align: center; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>مقهى مرجانة 🍽️</h1>
+    <div class="subtitle">أصالة المذاق المغربي في كل طبق</div>
+</header>
+
+<div class="menu-container">
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1541544741938-0af808871cc0?q=80&w=500" alt="طاجين">
+        <div class="food-details">
+            <h3>طاجين باللحم والبرقوق</h3>
+            <p>لحم غنمي ممتاز مع البرقوق المعسل واللوز المقلي</p>
+            <div class="price-tag">60 درهم</div>
+            <a href="https://wa.me/212600000000?text=طلب طاجين بالبرقوق" class="order-btn"><i class="fab fa-whatsapp"></i> اطلب الآن</a>
+        </div>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?q=80&w=500" alt="كسكس">
+        <div class="food-details">
+            <h3>كسكس بسبع خضار</h3>
+            <p>الكسكس المغربي التقليدي بالخضر الطازجة واللحم</p>
+            <div class="price-tag">50 درهم</div>
+            <a href="https://wa.me/212600000000?text=طلب كسكس" class="order-btn"><i class="fab fa-whatsapp"></i> اطلب الآن</a>
+        </div>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?q=80&w=500" alt="حريرة">
+        <div class="food-details">
+            <h3>حريرة مغربية ناضية</h3>
+            <p>شوربة الحريرة الغنية تقدم مع التمر والشباكية</p>
+            <div class="price-tag">25 درهم</div>
+            <a href="https://wa.me/212600000000?text=طلب حريرة" class="order-btn"><i class="fab fa-whatsapp"></i> اطلب الآن</a>
+        </div>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1511919094332-6019688da97e?q=80&w=500" alt="بسطيلة">
+        <div class="food-details">
+            <h3>بسطيلة بالدجاج</h3>
+            <p>بسطيلة مقرمشة بالدجاج واللوز على حقها وطريقها</p>
+            <div class="price-tag">70 درهم</div>
+            <a href="https://wa.me/212600000000?text=طلب بسطيلة" class="order-btn"><i class="fab fa-whatsapp"></i> اطلب الآن</a>
+        </div>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=500" alt="مشاوي">
+        <div class="food-details">
+            <h3>قضبان الشواء (بولفاف)</h3>
+            <p>لحم مشوي على الفحم بتتبيلة مغربية أصيلة</p>
+            <div class="price-tag">45 درهم</div>
+            <a href="https://wa.me/212600000000?text=طلب مشاوي" class="order-btn"><i class="fab fa-whatsapp"></i> اطلب الآن</a>
+        </div>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1562059390-a761a084768e?q=80&w=500" alt="شاي">
+        <div class="food-details">
+            <h3>براد شاي مغربي</h3>
+            <p>شاي منعنع مشحر بـ "الرزة" والجودة العالية</p>
+            <div class="price-tag">15 درهم</div>
+            <a href="https://wa.me/212600000000?text=طلب شاي" class="order-btn"><i class="fab fa-whatsapp"></i> اطلب الآن</a>
+        </div>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1599307767316-776533bb941c?q=80&w=500" alt="حلويات">
+        <div class="food-details">
+            <h3>صحن حلويات مغربية</h3>
+            <p>تشكيلة من كعب الغزال، غريبة، والفقاص</p>
+            <div class="price-tag">30 درهم</div>
+            <a href="https://wa.me/212600000000?text=طلب حلويات" class="order-btn"><i class="fab fa-whatsapp"></i> اطلب الآن</a>
+        </div>
+    </div>
+
+    <div class="food-card">
+        <img src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?q=80&w=500" alt="ساندويتش">
+        <div class="food-details">
+            <h3>ساندويتش كفتة</h3>
+            <p>ساندويتش كفتة مشوية مع الفريت والسلطة</p>
+            <div class="price-tag">35 درهم</div>
+            <a href="https://wa.me/212600000000?text=طلب ساندويتش" class="order-btn"><i class="fab fa-whatsapp"></i> اطلب الآن</a>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 جميع الحقوق محفوظة لـ مقهى مرجانة</p>
+</footer>
+
+</body>
+</html>
